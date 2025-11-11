@@ -6,7 +6,7 @@ The code suggestions should focus only on the following:
 
 [pr_code_suggestions]
 # auto approval 💎
-enable_auto_approval=false # Set to true to enable auto-approval of PRs under certain conditions
-auto_approve_for_low_review_effort=-1 # -1 to disable, [1-5] to set the threshold for auto-approval
-auto_approve_for_no_suggestions=false # If true, the PR will be auto-approved if there are no suggestions
+enable_auto_approval=true # Set to true to enable auto-approval of PRs under certain conditions
+auto_approve_for_low_review_effort=1 # -1 to disable, [1-5] to set the threshold for auto-approval
+auto_approve_for_no_suggestions=true # If true, the PR will be auto-approved if there are no suggestions
 ensure_ticket_compliance=false # Set to true to disable auto-approval of PRs if the ticket is not compliant
